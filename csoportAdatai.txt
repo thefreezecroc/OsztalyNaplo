@@ -1,0 +1,11 @@
+Név;Jegyek;Atlagok
+Kovács Kotond;5,4,5,3,4;matek:4.2,magyar:4.0,angol:4.6
+Radnai JociPoci;3,3,4,2,3;matek:3.0,magyar:2.8,angol:3.2
+Pum Pál;5,5,4,5,5;matek:5.0,magyar:4.8,angol:4.6
+Füty Imre;2,3,2,3,2;matek:2.4,magyar:2.6,angol:2.2
+Gec Imre;4,4,5,4,4;matek:4.2,magyar:4.0,angol:4.4
+Lakatos Rikárdó Alfonzo;5,5,5,5,5;matek:5.0,magyar:5.0,angol:5.0
+Mazák Bumbáko;5,5,5,4,5;matek:4.8,magyar:4.6,angol:5.0
+III. Durdikh;2,2,3,2,2;matek:2.2,magyar:2.0,angol:2.4
+Kiss Guráno;4,3,4,3,4;matek:3.6,magyar:3.4,angol:3.8
+Báki Hhrustalo;3,2,3,3,2;matek:2.6,magyar:2.4,angol:2.8
